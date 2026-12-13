@@ -5,7 +5,7 @@
 ![GitHub branch check runs](https://img.shields.io/github/check-runs/Artprozew/GenshinRichPresence/master?style=for-the-badge)
 
 ## Overview
-Modified version of [GenshinRichPresence](https://github.com/Artprozew/GenshinRichPresence) to be compatible with XXMI (GIMI), all credits to the original creator.
+Modified version of [GenshinRichPresence](https://github.com/Artprozew/GenshinRichPresence) to be compatible with [XXMI](https://github.com/SpectrumQT/XXMI-Libs-Package) (GIMI), all credits to the original creator.
 
 **Show your friends on Discord what you're up to in Genshin Impact!**
 
@@ -31,14 +31,15 @@ However, anti-virus **might** flag the .exe incorrectly as a "virus", you can ch
 ### Prerequisites
 
 - Download and extract the zipped file from [Releases][releases].
-- Have [GIMI][GIMI] set-up.
+- Have XXMI (GIMI) installed.
 
 ### Instructions
 
 1. Open the `config.ini` file on the project root folder and set the required paths on the **Essential Settings** section.
-2. Run the executable, and if anything goes right, an icon will appear on your **system tray**.
-3. Your activity must now be visible on your Discord profile, have fun!
-
+2. open XXMI launcher → Settings → GIMI  → Log file Output Verbosity → Info.
+3. Run the executable, and if anything goes right, an icon will appear on your **system tray**.
+4. Your activity must now be visible on your Discord profile, have fun!
+Optional: open XXMI launcher → GIMI → Settings → Advanced → Enable Pre-Launch Command → set the path for GenshinRichPresence.exe, this will allow to launch GIMI and the rpc at the same time.
 ## Running from Source Code
 
 This method is suitable for users **familiar with Python** or **encountering issues with the executable**.
