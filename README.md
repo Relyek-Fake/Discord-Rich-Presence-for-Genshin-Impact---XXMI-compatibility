@@ -35,11 +35,11 @@ However, anti-virus **might** flag the .exe incorrectly as a "virus", you can ch
 
 ### Instructions
 
-1. Open the `config.ini` file on the project root folder and set the required paths on the **Essential Settings** section, is preconfigured with:
-  `GIMI_DIRECTORY = C:\\Users\\LEGION\\AppData\\Roaming\\XXMI Launcher\\GIMI` (If your XXMI GIMI folder is elsewhere, edit this)
+1. Open the `config.ini` file on the project root folder and set the required paths on the **Essential Settings** section:
+  `GIMI_DIRECTORY =` **(set your XXMI Launcher\GIMI path here)**
   `GIMI_LOG_NAME = d3d11_log.txt`
-  START_GAME_AND_GIMI = False (Don't change this, XXMI Launcher will do it instead)
-  COPY_REQUIRED_DATA = True
+  `START_GAME_AND_GIMI = False` (Don't change this, XXMI Launcher will do it instead)
+  `COPY_REQUIRED_DATA = True`
 3. Open XXMI launcher → Settings → GIMI  → "Log file Output Verbosity" to "Info", this will generate `d3d11_log.txt` which the app will be able to read.
 4. Without leaving XXMI Launcher: Advanced → Enable "Pre-Launch Command" or "Post-Load Command" (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe )this will allow to launch GIMI and the rpc at the same time)
 5. If anything goes right, an icon will appear on your **system tray**.
