@@ -5,7 +5,7 @@
 ![GitHub branch check runs](https://img.shields.io/github/check-runs/Artprozew/GenshinRichPresence/master?style=for-the-badge)
 
 ## Overview
-Modified version of [GenshinRichPresence](https://github.com/Artprozew/GenshinRichPresence) to be compatible with [XXMI](https://github.com/SpectrumQT/XXMI-Libs-Package) (GIMI), all credits to the original creator.
+Modified version of [GenshinRichPresence](https://github.com/Artprozew/GenshinRichPresence) to be compatible with [XXMI](https://github.com/SpectrumQT/XXMI-Libs-Package) (GIMI), credits to the original creator.
 
 **Show your friends on Discord what you're up to in Genshin Impact!**
 
@@ -30,7 +30,7 @@ However, anti-virus **might** flag the .exe incorrectly as a "virus", you can ch
 
 ### Prerequisites
 
-- Download and extract the zipped file from [Releases][releases].
+- Download and extract the zipped file from releases.
 - Have XXMI (GIMI) installed.
 
 ### Instructions
@@ -39,15 +39,8 @@ However, anti-virus **might** flag the .exe incorrectly as a "virus", you can ch
 2. open XXMI launcher → Settings → GIMI  → Log file Output Verbosity → Info.
 3. Run the executable, and if anything goes right, an icon will appear on your **system tray**.
 4. Your activity must now be visible on your Discord profile, have fun!
-Optional: open XXMI launcher → GIMI → Settings → Advanced → Enable Pre-Launch Command → set the path for GenshinRichPresence.exe, this will allow to launch GIMI and the rpc at the same time.
-## Running from Source Code
+Optional: open XXMI launcher → GIMI → Settings → Advanced → Enable Pre-Launch Command or Post-Load Command (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe, this will allow to launch GIMI and the rpc at the same time.
 
-This method is suitable for users **familiar with Python** or **encountering issues with the executable**.
-
-### Prerequisites
-
-- Have [GIMI][GIMI] set-up.
-- [Python 3.9+][Python] (Python already comes with [pip][pip] installed, but [Poetry][Poetry] is recommended).
 
 ### Installation
 
