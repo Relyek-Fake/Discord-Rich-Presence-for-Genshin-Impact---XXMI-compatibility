@@ -1,0 +1,7 @@
+requests>=2.31,<3
+pywin32>=306
+pypresence>=4.3,<5
+psutil>=5.9.8,<7
+python-dotenv>=1,<2
+pystray>=0.19.5,<1
+Pillow>=10.4,<12
