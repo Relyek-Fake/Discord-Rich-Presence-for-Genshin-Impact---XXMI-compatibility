@@ -215,6 +215,7 @@ This project is licensed under MIT license; Refer to: [LICENSE](https://github.c
 
 ## Credits
 
+- [Artprozew's](https://github.com/Artprozew/GenshinRichPresence) GenshinRichPresence used as base code
 - Region data/hashes extracted from [golanah921's][golanah921] Region.ini
 - Temporary app icon image (used as a placeholder icon) by [@KisekiHikari][KisekiHikari] on Twitter
 
