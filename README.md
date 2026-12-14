@@ -31,6 +31,7 @@ Validates GIMI_DIRECTORY by checking for d3d11.dll rather than the legacy 3DMigo
 - **Custom character hashes + Multiple custom hashes for one character (preserved across updates)**
 
 The program supports a separate file for hashes you add manually:
+
 `XXMI Launcher\GIMI\Mods\RichPresenceData\CustomCharacterData.ini`
 
 Start the program once so it creates `RichPresenceData` and the custom file. `CustomCharacterData.ini` accepts any non-empty suffix after the character name. The character name must remain between the first two `__` separators. Use a different suffix for each form/hash.
