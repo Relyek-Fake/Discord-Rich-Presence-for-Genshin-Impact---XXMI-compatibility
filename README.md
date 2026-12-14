@@ -5,7 +5,7 @@
 ![GitHub branch check runs](https://img.shields.io/github/check-runs/Artprozew/GenshinRichPresence/master?style=for-the-badge)
 
 ## Overview
-Modified version of [GenshinRichPresence](https://github.com/Artprozew/GenshinRichPresence) to be compatible with [XXMI](https://github.com/SpectrumQT/XXMI-Libs-Package) (GIMI) using ChatGPT, credits to the original creator.
+Modified version of [GenshinRichPresence](https://github.com/Artprozew/GenshinRichPresence) to be compatible with [XXMI](https://github.com/SpectrumQT/XXMI-Launcher) (GIMI) using ChatGPT, credits to the original creator.
 
 **Show your friends on Discord what you're up to in Genshin Impact!**
 
