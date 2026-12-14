@@ -193,7 +193,7 @@ There's still a lot to do, if you want to contribute, fork the repo, submit pull
 
 ## Licensing
 
-This project is licensed under MIT license; Refer to: [LICENSE][LICENSE]
+This project is licensed under MIT license; Refer to: [LICENSE](https://github.com/Relyek-Fake/Discord-Rich-Presence-for-Genshin-Impact---XXMI-compatibility/blob/main/LICENSE)
 
 ## Credits
 
@@ -203,25 +203,11 @@ This project is licensed under MIT license; Refer to: [LICENSE][LICENSE]
 [example1]: https://github.com/Artprozew/GenshinRichPresence/assets/33605982/08c95c5a-fb3f-44b1-9b19-f5dadb1e7bbb
 [example2]: https://github.com/Artprozew/GenshinRichPresence/assets/33605982/dd0f965b-8c63-4210-a9c0-74097e68c612
 
-[Virus Total]: https://www.virustotal.com/gui/file/c7d8a13a40c789618c9fe1dbb0bd25b6f46b66be19fc37b1b48dcb64beb496c7
-
 [GIMI]: https://github.com/SilentNightSound/GI-Model-Importer
-[Region.ini]: https://github.com/leotorrez/LeoTools/blob/main/releases/Region.ini
 [Python]: https://www.python.org/downloads/release/python-3123
-[pip]: https://pip.pypa.io/en/stable/installation/
-[Poetry]: https://python-poetry.org/docs/#installing-with-the-official-installer
-[GH Download]: https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives
-[GH Clone]: https://docs.github.com/pt/repositories/creating-and-managing-repositories/cloning-a-repository?platform=windows
 
 [golanah921]: https://gamebanana.com/tools/15459
 [KisekiHikari]: https://x.com/KisekiHikari
 
 [Windows Defender]: https://www.reddit.com/r/techsupport/comments/of8vph/windows_defender_identified_my_own_program_as/
 [WinDefender Exclusion]: https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26
-
-[LICENSE]: https://github.com/Artprozew/GenshinRichPresence/blob/master/LICENSE
-
-
-## XXMI Launcher compatibility
-
-See [README-XXMI.md](README-XXMI.md) for the XXMI-adapted configuration and setup instructions. This adaptation expects GIMI's `d3d11_log.txt` to be enabled with Log File Output Verbosity set to Warning.
