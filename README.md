@@ -56,12 +56,14 @@ Mods\RichPresenceData\WorldData.ini will automatically sync with repository upda
 - **Custom region hashes (CustomWorldData.ini)**
 
 The program creates CustomWorldData.ini in GIMI\Mods\RichPresenceData folder on first setup. Add one section per world hash. Keep the region name between the first two __ separators; the final part is a unique label for the object/hash, example:
+```ini
 [TextureOverride__Mondstadt__WolfhookIB]
 hash = 01234567
 [TextureOverride__Mondstadt__AnimalIB_2]
 hash = 89abcdef
 [TextureOverride__Mondstadt__StatueIB]
 hash = fedcba98
+```
 All three entries identify Mondstadt. Use different final labels when adding multiple hashes for the same region. CustomWorldData.ini is kept separate from WorldData.ini; custom entries are merged after the official data is updated. If a custom section has exactly the same full section name as an official section, its hash takes precedence.
 
 - **Custom INI files are not overwritten during automatic updates**
@@ -75,7 +77,9 @@ Improved reading of configuration files to avoid encoding issues.
 - **Saving the Last Session**
 
 Incorporation of LastSession.json in mods folder to preserve the last detected character and region, this is to avoid an empty character and region slots in Discord at first run.
+
 Automatic retrieval of this data upon restarting RichPresence.
+
 The JSON file is saved only when RichPresence is closed normally, a temporary file and safe replacement are used to reduce the risk of leaving an incomplete JSON file.
 
 ### Prerequisites
