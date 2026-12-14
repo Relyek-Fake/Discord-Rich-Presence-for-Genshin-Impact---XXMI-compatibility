@@ -215,8 +215,9 @@ This project is licensed under MIT license; Refer to: [LICENSE](https://github.c
 
 ## Credits
 
-- [Artprozew's](https://github.com/Artprozew/GenshinRichPresence) GenshinRichPresence used as base code
-- Region data/hashes extracted from [golanah921's][golanah921] Region.ini
+- [Artprozew's](https://github.com/Artprozew/GenshinRichPresence) GenshinRichPresence used as base code.
+- [SpectrumQT's](https://github.com/SpectrumQT/XXMI-Launcher) XXMI Launcher.
+- Region data/hashes extracted from [SilentNightSound's](https://github.com/SilentNightSound/GIMI-Package/blob/main/GIMI/Core/GIMI/Libraries/Region.ini) Region.ini
 - Temporary app icon image (used as a placeholder icon) by [@KisekiHikari][KisekiHikari] on Twitter
 
 [example1]: https://github.com/Artprozew/GenshinRichPresence/assets/33605982/08c95c5a-fb3f-44b1-9b19-f5dadb1e7bbb
