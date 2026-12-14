@@ -35,10 +35,10 @@ The program supports a separate file for hashes you add manually:
 
 Start the program once so it creates RichPresenceData and the custom file, CustomCharacterData.ini accepts any non-empty suffix after the character name. The character name must remain between the first two __ separators. Use a different suffix for each form/hash:
 Example, one character with two forms:
-[TextureOverride__Vodyanitsa__HUMAN_FORM]
-hash = HASH_HUMAN
-[TextureOverride__Vodyanitsa__MERMAID_FORM]
-hash = HASH_MERMAID
+```[TextureOverride__Vodyanitsa__HUMAN_FORM]```
+```hash = HASH_HUMAN```
+```[TextureOverride__Vodyanitsa__MERMAID_FORM]```
+```hash = HASH_MERMAID```
 Both sections are detected as the same character: "Vodyanitsa".
 Add more sections with different suffixes for additional forms/hashes, do not repeat the exact same section name; each hash needs a unique suffix.
 
