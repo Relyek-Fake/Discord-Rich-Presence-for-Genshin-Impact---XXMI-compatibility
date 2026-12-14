@@ -104,7 +104,9 @@ The JSON file is saved only when RichPresence is closed normally, a temporary fi
 
 4. Without leaving XXMI Launcher: Advanced → Enable "Pre-Launch Command" or "Post-Load Command" (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe )this will allow to launch GIMI and the rpc at the same time)
 <img width="780" height="273" alt="image" src="https://github.com/user-attachments/assets/dafe340e-470a-425f-a51d-d8912875bbbf" />
+
 or
+
 <img width="790" height="277" alt="image" src="https://github.com/user-attachments/assets/bfa376f3-0dcb-4754-86ac-547ab2e58555" />
 
 ### Running
