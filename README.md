@@ -99,10 +99,10 @@ The JSON file is saved only when RichPresence is closed normally, a temporary fi
   `START_GAME_AND_GIMI = False` (Don't change this, XXMI Launcher will do it instead)
   `COPY_REQUIRED_DATA = True`
 ```
-3. Open XXMI launcher → Settings → GIMI  → "Log file Output Verbosity" to "Info", this will generate `d3d11_log.txt` which the app will be able to read.
+2. Open XXMI launcher → Settings → GIMI  → "Log file Output Verbosity" to "Info", this will generate `d3d11_log.txt` which the app will be able to read.
 <img width="747" height="125" alt="image" src="https://github.com/user-attachments/assets/6a24773d-8a7c-499d-a29e-b1d11b1e9552" />
 
-4. Without leaving XXMI Launcher: Advanced → Enable "Pre-Launch Command" or "Post-Load Command" (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe )this will allow to launch GIMI and the rpc at the same time)
+3. Without leaving XXMI Launcher: Advanced → Enable "Pre-Launch Command" or "Post-Load Command" (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe )this will allow to launch GIMI and the rpc at the same time)
 <img width="780" height="273" alt="image" src="https://github.com/user-attachments/assets/dafe340e-470a-425f-a51d-d8912875bbbf" />
 
 or
