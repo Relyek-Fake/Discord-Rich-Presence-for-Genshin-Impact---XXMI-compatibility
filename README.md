@@ -161,7 +161,7 @@ Example:
 ```ini
 Beidou = https://media1.tenor.com/m/DbFEScXrM_0AAAAd/mihoyo-genshin.gif
 ```
-Optional: If you have a video/gif/image and you wanna use it, you can upload it there:
+Optional: If you have a video/gif/image and you wanna use it, you can upload it here:
   - Images: Imgur, ImgBB
   - Gifs: Klipy (recently Discord changed GIF integration from Tenor to Klipy), Giphy, Tenor, ImgBB (also allows gifs)
   - Videos: You will have to convert it to .gif, and it must be short enough to be uploaded to the page you chose.
