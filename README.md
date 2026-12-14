@@ -95,23 +95,15 @@ The JSON file is saved only when RichPresence is closed normally, a temporary fi
   `GIMI_LOG_NAME = d3d11_log.txt`
   `START_GAME_AND_GIMI = False` (Don't change this, XXMI Launcher will do it instead)
   `COPY_REQUIRED_DATA = True`
-3. Open XXMI launcher → Settings → GIMI  → "Log file Output Verbosity" to "Info", this will generate `d3d11_log.txt` which the app will be able to read.
-4. Without leaving XXMI Launcher: Advanced → Enable "Pre-Launch Command" or "Post-Load Command" (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe )this will allow to launch GIMI and the rpc at the same time)
-5. If anything goes right, an icon will appear on your **system tray**.
-6. Your activity must now be visible on your Discord profile, have fun!
+2. Open XXMI launcher → Settings → GIMI  → "Log file Output Verbosity" to "Info", this will generate `d3d11_log.txt` which the app will be able to read.
+3. Without leaving XXMI Launcher: Advanced → Enable "Pre-Launch Command" or "Post-Load Command" (it works in any of them, in case you use reshade or somethin like that) → Disable "Wait for the Command completion load" → set the path for GenshinRichPresence.exe )this will allow to launch GIMI and the rpc at the same time)
 
 ### Running
 1. Make sure Discord desktop is running and you are logged in.
 2. Start Genshin Impact from XXMI Launcher (or GIMI Quick Start).
-3. 
+3. If you did it right, an icon will appear on your **system tray**.
+5. Your activity must now be visible on your Discord profile, have fun!
 
-
-Install Python 3.9 or newer.
-From this project directory, run: python -m pip install -r requirements.txt
-Make sure Discord desktop is running and you are logged in.
-Start Genshin Impact from XXMI Launcher.
-Run pythonw src/main.py from the project root.
-The program waits for the Genshin process and then waits up to 120 seconds for the GIMI log file.
 ## Common Knowledge
 
 When the program starts, it will **stay hidden** on your **system tray**, and will wait your game to open **within 60 seconds**, if it doesn't find it or if you close your game, the **program will also close itself**.
@@ -125,9 +117,9 @@ Some of the issues described here may be fixed or worked around in the future. T
 
 - This adaptation relies on GIMI's d3d11_log.txt containing TextureOverride entries that mention RichPresenceData, as the original project does. If the log exists but does not contain those entries, the RPC cannot identify the active character/region; collect a sample log and report it for further adjustment.
 
-- Occasionally, especially during **teleports**, the program might display an incorrect character. This issue can also be fixed when you switch characters. ([#17][#17])
+- Occasionally, especially during **teleports**, the program might display an incorrect character. This issue can also be fixed when you switch characters.
 - When there's **more than one playable character** on screen, the program can also struggle to detect your character correctly (e.g.: Multiplayer or cutscenes).
-- Due to the program relying on analyzing **hashes**, some information might be incorrect at times. These hashes may be wrong or outdated. ([#27][#27])
+- Due to the program relying on analyzing **hashes**, some information might be incorrect at times. These hashes may be wrong or outdated.
 
 ## Disclaimer
 
