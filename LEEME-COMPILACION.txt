@@ -1,0 +1,2 @@
+Esta version genera una carpeta portable con GenshinRichPresence.exe y sus archivos de recursos/dependencias al mismo nivel, sin carpeta _internal.
+Compila ejecutando build_windows.bat. Al terminar, conserva toda la carpeta dist\GenshinRichPresence. Puedes moverla a otra ubicacion.
