@@ -104,6 +104,50 @@ The JSON file is saved only when RichPresence is closed normally, a temporary fi
 3. If you did it right, an icon will appear on your **system tray**.
 5. Your activity must now be visible on your Discord profile, have fun!
 
+## Running from Source
+
+If you prefer to run the program directly from the source code instead of downloading the precompiled executable, follow these steps.
+
+**1. Clone the repository**
+
+Open PowerShell and run:
+
+```bash
+git clone https://github.com/Relyek-Fake/Discord-Rich-Presence-for-Genshin-Impact---XXMI-compatibility.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Discord-Rich-Presence-for-Genshin-Impact---XXMI-compatibility
+```
+
+**2. Create a virtual environment**
+
+```bash
+py -3.12 -m venv .venv
+```
+
+**3. Activate the virtual environment**
+
+```bash
+.venv\Scripts\activate
+```
+
+**4. Install the required dependencies**
+
+```bash
+python -m pip install -r requirements-runtime.txt
+```
+
+**5. Run the program**
+
+```bash
+python src/main.py
+```
+
+The program will now run directly from the Python source code without requiring the precompiled executable.
+
 ## Common Knowledge
 
 When the program starts, it will **stay hidden** on your **system tray**, and will wait your game to open **within 60 seconds**, if it doesn't find it or if you close your game, the **program will also close itself**.
