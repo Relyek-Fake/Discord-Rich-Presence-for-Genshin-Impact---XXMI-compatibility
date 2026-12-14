@@ -171,6 +171,14 @@ GenshinRichPresence is an **unofficial third-party** application and is not affi
 
 ### Anti-Virus Disclaimer
 
+The compiled release has been scanned with VirusTotal.
+
+[![VirusTotal Scan](https://img.shields.io/badge/VirusTotal-View%20Scan-blue?logo=virustotal)](https://www.virustotal.com/gui/file/a3dcd1931002c6d8c2ab4c2e53406fe7caad69683640e47debbc471cede136f7/detection)
+
+[View VirusTotal Scan Results](https://www.virustotal.com/gui/file/a3dcd1931002c6d8c2ab4c2e53406fe7caad69683640e47debbc471cede136f7/detection)
+
+*Note: VirusTotal results may change as antivirus engines update their detection databases.*
+
 Some anti-virus software (Windows Defender or similar) might flag the executable as a potential threat due to overly cautious heuristics. This is a known issue called **"false positive"**, especially considering the program is built from **Python** code.
 
 Python is a widely used and well-established programming language known for its security. However, anti-virus software might sometimes **misinterpret** the behavior of programs created with Python. See: [Windows Defender false positives][Windows Defender]
