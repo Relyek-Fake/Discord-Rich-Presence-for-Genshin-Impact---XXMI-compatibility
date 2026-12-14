@@ -74,6 +74,7 @@ If you added your own hashes, back up CustomCharacterData.ini and CustomWorldDat
 
 Support for INI files encoded in UTF-8 and UTF-16 (LE/BE).
 Improved reading of configuration files to avoid encoding issues.
+
 - **Saving the Last Session**
 
 Incorporation of LastSession.json in mods folder to preserve the last detected character and region, this is to avoid an empty character and region slots in Discord at first run.
@@ -147,6 +148,22 @@ python src/main.py
 ```
 
 The program will now run directly from the Python source code without requiring the precompiled executable.
+
+## Character's Image Cuztomization
+
+Open config.ini, in **CHARACTER_IMG** section, you can put any image or gif (not videos) as long as discord can embed it, only 1 per character.
+It must have this structure:
+```ini
+Name = (.gif/.png/.jpg/.web, etc, the link must end with the file extension)
+```
+Example:
+```ini
+Beidou = https://media1.tenor.com/m/DbFEScXrM_0AAAAd/mihoyo-genshin.gif
+```
+Optional: If you have a video/gif/image and you wanna use it, you can upload it there:
+  - Images: Imgur, ImgBB
+  - Gifs: Klipy (recently Discord changed GIF integration from Tenor to Klipy), Giphy, Tenor, ImgBB (also allows gifs)
+  - Videos: You will have to convert it to .gif, and it must be short enough to be uploaded to the page you chose.
 
 ## Common Knowledge
 
