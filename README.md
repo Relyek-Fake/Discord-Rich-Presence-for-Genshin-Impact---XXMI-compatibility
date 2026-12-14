@@ -33,14 +33,21 @@ Validates GIMI_DIRECTORY by checking for d3d11.dll rather than the legacy 3DMigo
 The program supports a separate file for hashes you add manually:
 `XXMI Launcher\GIMI\Mods\RichPresenceData\CustomCharacterData.ini`
 
-Start the program once so it creates RichPresenceData and the custom file, CustomCharacterData.ini accepts any non-empty suffix after the character name. The character name must remain between the first two __ separators. Use a different suffix for each form/hash:
+Start the program once so it creates `RichPresenceData` and the custom file. `CustomCharacterData.ini` accepts any non-empty suffix after the character name. The character name must remain between the first two `__` separators. Use a different suffix for each form/hash.
+
 Example, one character with two forms:
-```[TextureOverride__Vodyanitsa__HUMAN_FORM]```
-```hash = HASH_HUMAN```
-```[TextureOverride__Vodyanitsa__MERMAID_FORM]```
-```hash = HASH_MERMAID```
-Both sections are detected as the same character: "Vodyanitsa".
-Add more sections with different suffixes for additional forms/hashes, do not repeat the exact same section name; each hash needs a unique suffix.
+
+```ini
+[TextureOverride__Vodyanitsa__HUMAN_FORM]
+hash = HASH_HUMAN
+
+[TextureOverride__Vodyanitsa__MERMAID_FORM]
+hash = HASH_MERMAID
+```
+
+Both sections are detected as the same character: `"Vodyanitsa"`.
+
+Add more sections with different suffixes for additional forms/hashes. Do not repeat the exact same section name; each hash needs a unique suffix.
 
 - **Region hashes linked to GIMI's [Region.ini](https://github.com/SilentNightSound/GIMI-Package/blob/main/GIMI/Core/GIMI/Libraries/Region.ini)**
 
