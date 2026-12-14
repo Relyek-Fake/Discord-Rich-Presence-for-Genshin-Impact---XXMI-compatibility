@@ -185,7 +185,7 @@ Python is a widely used and well-established programming language known for its 
 
 If you're confident the program is safe, you can [add an exclusion][WinDefender Exclusion] for the program's executable file in your anti-virus software settings. This will **prevent** it from being flagged in the future.
 
-We assure you that the program is **entirely safe** and does not contain any malicious code. If you encounter any issues running the program from the downloaded executable file, you can try [running from source code](#running-from-source-code)
+We assure you that the program is **entirely safe** and does not contain any malicious code. If you encounter any issues running the program from the downloaded executable file, you can try [running from source code](https://github.com/Relyek-Fake/Discord-Rich-Presence-for-Genshin-Impact---XXMI-compatibility/blob/main/README.md#running-from-source)
 
 ## Contributing
 
